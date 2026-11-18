@@ -35,6 +35,8 @@ mod indexmap;
 mod inline_subschemas;
 #[cfg(feature = "jiff02")]
 mod jiff;
+#[cfg(feature = "jiff1")]
+mod jiff1;
 mod macros;
 mod map;
 mod remote_derive;

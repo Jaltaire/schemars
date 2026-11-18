@@ -79,6 +79,9 @@ mod indexmap2;
 #[cfg(feature = "jiff02")]
 mod jiff02;
 
+#[cfg(feature = "jiff1")]
+mod jiff1;
+
 #[cfg(feature = "optional-field01")]
 mod optional_field01;
 
